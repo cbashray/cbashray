@@ -9,7 +9,7 @@
 <br />
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-ashray.me-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00f5d4&labelColor=161b22)](https://ashray.me/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-ashray006-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161b22)](https://www.linkedin.com/in/ashray006/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-cbashray-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161b22)](https://www.linkedin.com/in/cbashray/)
 [![GitHub](https://img.shields.io/badge/GITHUB-cbashray-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22)](https://github.com/cbashray)
 [![Email](https://img.shields.io/badge/EMAIL-cbashray%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22)](mailto:cbashray@gmail.com)
 
